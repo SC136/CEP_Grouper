@@ -42,7 +42,7 @@ export default function RootLayout({
             </footer>
           </div>
         </AuthProvider>
-        <Script src="https://analytics-hub-ashen.vercel.app/t.js" data-site="cep-grouper" data-live-only="true" />
+        <Script src="https://sheepfold.vercel.app/t.js" data-site="cep-grouper" data-live-only="true" />
       </body>
     </html>
   );
