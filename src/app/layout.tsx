@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "./fixes.css"; // Add our fixes CSS
@@ -41,6 +42,7 @@ export default function RootLayout({
             </footer>
           </div>
         </AuthProvider>
+        <Script src="https://analytics-hub-ashen.vercel.app/t.js" data-site="cep-grouper" data-live-only="true" />
       </body>
     </html>
   );
